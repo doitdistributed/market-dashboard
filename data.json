@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-11T12:03:53Z",
+  "generated_at": "2026-12-11T18:03:31Z",
   "futures": [],
   "dxvix": [
     {
       "sym": "DX-Y.NYB",
-      "price": 105.136,
-      "d1": -0.51,
-      "w1": 0.22,
-      "hi52": -0.59,
-      "ytd": 6.82,
+      "price": 105.546,
+      "d1": -0.12,
+      "w1": 0.62,
+      "hi52": -0.2,
+      "ytd": 7.24,
       "spark": [
         -0.25,
         0.1,
         -0.09,
         0.97,
-        -0.51
+        -0.12
       ],
-      "updatedAt": 1796990655971,
+      "updatedAt": 1797012242710,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -24,19 +24,19 @@
     },
     {
       "sym": "^VIX",
-      "price": 25.27,
-      "d1": -3.66,
-      "w1": 16.61,
-      "hi52": -36.87,
-      "ytd": 74.16,
+      "price": 23.2,
+      "d1": -11.55,
+      "w1": 7.06,
+      "hi52": -42.04,
+      "ytd": 59.89,
       "spark": [
         7.34,
         -6.15,
         -5.04,
         26.53,
-        -3.66
+        -11.55
       ],
-      "updatedAt": 1796990655972,
+      "updatedAt": 1797012242711,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -46,19 +46,19 @@
   "metals": [
     {
       "sym": "GC=F",
-      "price": 3761.6001,
-      "d1": 0.42,
-      "w1": -0.57,
-      "hi52": -32.66,
-      "ytd": -13.12,
+      "price": 3740.3999,
+      "d1": -0.14,
+      "w1": -1.13,
+      "hi52": -33.04,
+      "ytd": -13.61,
       "spark": [
         0.04,
         0.32,
         0.12,
         -1.47,
-        0.42
+        -0.14
       ],
-      "updatedAt": 1796990659163,
+      "updatedAt": 1797012246759,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -66,39 +66,39 @@
     },
     {
       "sym": "SI=F",
-      "price": 44.515,
-      "d1": 1.39,
-      "w1": -2.56,
-      "hi52": -63.3,
-      "ytd": -36.91,
+      "price": 43.565,
+      "d1": -0.77,
+      "w1": -4.64,
+      "hi52": -64.08,
+      "ytd": -38.25,
       "spark": [
         -2.3,
         0.65,
         1.21,
         -3.44,
-        1.39
+        -0.77
       ],
-      "updatedAt": 1796990659164,
-      "ema_5_10": true,
+      "updatedAt": 1797012246760,
+      "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Silver Sep 26"
     },
     {
       "sym": "HG=F",
-      "price": 5.557,
-      "d1": 1.5,
-      "w1": -0.38,
-      "hi52": -18.64,
-      "ytd": -1.47,
+      "price": 5.471,
+      "d1": -0.07,
+      "w1": -1.92,
+      "hi52": -19.9,
+      "ytd": -3.0,
       "spark": [
         -1.95,
         0.61,
         1.38,
         -1.86,
-        1.5
+        -0.07
       ],
-      "updatedAt": 1796990659165,
+      "updatedAt": 1797012246761,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -106,19 +106,19 @@
     },
     {
       "sym": "PL=F",
-      "price": 1308.8,
-      "d1": 0.43,
-      "w1": -3.13,
-      "hi52": -54.12,
-      "ytd": -38.43,
+      "price": 1285.1,
+      "d1": -1.39,
+      "w1": -4.88,
+      "hi52": -54.95,
+      "ytd": -39.54,
       "spark": [
         -0.45,
         -1.16,
         1.97,
         -3.87,
-        0.43
+        -1.39
       ],
-      "updatedAt": 1796990659167,
+      "updatedAt": 1797012246762,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -126,19 +126,19 @@
     },
     {
       "sym": "PA=F",
-      "price": 927.0,
-      "d1": 2.92,
-      "w1": -3.06,
-      "hi52": -57.28,
-      "ytd": -44.42,
+      "price": 910.5,
+      "d1": 1.09,
+      "w1": -4.79,
+      "hi52": -58.04,
+      "ytd": -45.41,
       "spark": [
         -1.64,
         -1.78,
         -0.04,
         -2.47,
-        2.92
+        1.09
       ],
-      "updatedAt": 1796990659168,
+      "updatedAt": 1797012246763,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -148,19 +148,19 @@
   "commod": [
     {
       "sym": "CL=F",
-      "price": 77.28,
-      "d1": -5.65,
-      "w1": -7.06,
-      "hi52": -35.32,
-      "ytd": 34.82,
+      "price": 77.35,
+      "d1": -5.57,
+      "w1": -6.98,
+      "hi52": -35.26,
+      "ytd": 34.94,
       "spark": [
         -1.88,
         0.86,
         -0.34,
         -0.12,
-        -5.65
+        -5.57
       ],
-      "updatedAt": 1796990660431,
+      "updatedAt": 1797012248206,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -168,19 +168,19 @@
     },
     {
       "sym": "NG=F",
-      "price": 4.009,
-      "d1": 0.88,
-      "w1": 11.86,
-      "hi52": -48.78,
-      "ytd": 10.81,
+      "price": 3.989,
+      "d1": 0.38,
+      "w1": 11.3,
+      "hi52": -49.04,
+      "ytd": 10.25,
       "spark": [
         -2.99,
         3.74,
         1.14,
         8.94,
-        0.88
+        0.38
       ],
-      "updatedAt": 1796990660432,
+      "updatedAt": 1797012248207,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -188,19 +188,19 @@
     },
     {
       "sym": "USO",
-      "price": 136.33,
-      "d1": -0.65,
-      "w1": -2.75,
-      "hi52": -20.66,
-      "ytd": 97.69,
+      "price": 129.265,
+      "d1": -5.18,
+      "w1": -6.72,
+      "hi52": -24.77,
+      "ytd": 87.45,
       "spark": [
-        -1.14,
         -2.24,
         1.25,
         0.04,
-        -0.65
+        -0.65,
+        -5.18
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012248208,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -210,38 +210,38 @@
   "yields": [
     {
       "sym": "^TNX",
-      "price": 4.929,
-      "d1": -0.8,
-      "w1": -14.7,
-      "hi52": -43.5,
-      "ytd": 74.2,
+      "price": 4.877,
+      "d1": -5.2,
+      "w1": -14.5,
+      "hi52": -48.7,
+      "ytd": 69.0,
       "spark": [
-        -5.4,
         -1.8,
         0.0,
         -6.7,
-        -0.8
+        -0.8,
+        -5.2
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012249541,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false
     },
     {
       "sym": "^TYX",
-      "price": 5.303,
-      "d1": -0.9,
-      "w1": -11.5,
-      "hi52": -42.9,
-      "ytd": 43.9,
+      "price": 5.258,
+      "d1": -4.5,
+      "w1": -12.0,
+      "hi52": -47.4,
+      "ytd": 39.4,
       "spark": [
-        -4.0,
         -1.2,
         0.1,
         -5.5,
-        -0.9
+        -0.9,
+        -4.5
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012249542,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false
@@ -250,42 +250,42 @@
   "global": [
     {
       "sym": "^N225",
-      "price": 57564.6094,
-      "d1": -3.76,
-      "w1": -3.97,
-      "hi52": -20.96,
-      "ytd": 11.06,
+      "price": 59814.0391,
+      "d1": 0.77,
+      "w1": -2.91,
+      "hi52": -17.87,
+      "ytd": 15.4,
       "spark": [
+        -2.7,
         -0.54,
         0.65,
         -1.1,
-        0.77,
-        -3.76
+        0.77
       ],
       "updatedAt": 1796971503000,
-      "ema_5_10": false,
+      "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Nikkei 225"
     },
     {
       "sym": "^KS11",
-      "price": 5064.3198,
-      "d1": -5.36,
-      "w1": -3.38,
-      "hi52": -46.04,
-      "ytd": 17.51,
+      "price": 5351.0898,
+      "d1": 1.71,
+      "w1": -3.03,
+      "hi52": -42.99,
+      "ytd": 24.17,
       "spark": [
+        -5.01,
         -0.34,
         2.0,
         -1.27,
-        1.71,
-        -5.36
+        1.71
       ],
       "updatedAt": 1796987140000,
       "ema_5_10": true,
       "ema_5_15": true,
-      "ema_uptrend": false,
+      "ema_uptrend": true,
       "name": "KOSPI Composite Index"
     },
     {
@@ -310,17 +310,17 @@
     },
     {
       "sym": "000001.SS",
-      "price": 3629.0979,
-      "d1": -0.65,
-      "w1": 0.29,
-      "hi52": -14.79,
-      "ytd": -9.8,
+      "price": 3652.708,
+      "d1": 0.49,
+      "w1": -0.31,
+      "hi52": -14.23,
+      "ytd": -9.21,
       "spark": [
+        -1.24,
         -0.5,
         1.08,
         -0.12,
-        0.49,
-        -0.65
+        0.49
       ],
       "updatedAt": 1796972429000,
       "ema_5_10": true,
@@ -330,17 +330,17 @@
     },
     {
       "sym": "^HSI",
-      "price": 22227.4102,
-      "d1": -0.88,
-      "w1": -0.2,
-      "hi52": -20.78,
-      "ytd": -15.61,
+      "price": 22424.4297,
+      "d1": -0.08,
+      "w1": -0.5,
+      "hi52": -20.07,
+      "ytd": -14.86,
       "spark": [
+        -1.17,
         0.36,
         0.9,
         -0.49,
-        -0.08,
-        -0.88
+        -0.08
       ],
       "updatedAt": 1796976538000,
       "ema_5_10": false,
@@ -350,19 +350,19 @@
     },
     {
       "sym": "^FTSE",
-      "price": 10773.2402,
-      "d1": -0.96,
-      "w1": -1.85,
-      "hi52": -2.29,
-      "ytd": 8.26,
+      "price": 10790.9199,
+      "d1": -0.79,
+      "w1": -1.69,
+      "hi52": -2.13,
+      "ytd": 8.44,
       "spark": [
         0.01,
         -0.23,
         0.24,
         -0.92,
-        -0.96
+        -0.79
       ],
-      "updatedAt": 1796989735000,
+      "updatedAt": 1797006930000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -370,19 +370,19 @@
     },
     {
       "sym": "^FCHI",
-      "price": 8168.6099,
-      "d1": -1.12,
-      "w1": -2.14,
-      "hi52": -6.7,
-      "ytd": -0.32,
+      "price": 8230.29,
+      "d1": -0.37,
+      "w1": -1.4,
+      "hi52": -5.99,
+      "ytd": 0.43,
       "spark": [
         -0.01,
         -0.43,
         0.79,
         -1.37,
-        -1.12
+        -0.37
       ],
-      "updatedAt": 1796989725000,
+      "updatedAt": 1797008702000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -390,19 +390,19 @@
     },
     {
       "sym": "^GDAXI",
-      "price": 25199.9004,
-      "d1": -1.58,
-      "w1": -2.77,
-      "hi52": -6.67,
-      "ytd": 2.69,
+      "price": 25315.5996,
+      "d1": -1.13,
+      "w1": -2.32,
+      "hi52": -6.24,
+      "ytd": 3.16,
       "spark": [
         -0.45,
         -0.16,
         0.84,
         -1.43,
-        -1.58
+        -1.13
       ],
-      "updatedAt": 1796989736000,
+      "updatedAt": 1797008400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -411,120 +411,120 @@
   ],
   "portfolio_core": [
     {
-      "sym": "EXS1.DE",
-      "price": 207.65,
-      "d1": -1.52,
-      "w1": -2.81,
-      "hi52": -6.65,
-      "ytd": 2.19,
-      "spark": [
-        -0.49,
-        -0.14,
-        0.85,
-        -1.52,
-        -1.52
-      ],
-      "updatedAt": 1796990637977,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "iShares Core DAX UCITS ETF DE I"
-    },
-    {
-      "sym": "XESX.DE",
-      "price": 62.63,
-      "d1": -1.54,
-      "w1": -2.94,
-      "hi52": -8.17,
-      "ytd": 5.7,
-      "spark": [
-        -0.33,
-        -0.14,
-        0.53,
-        -1.49,
-        -1.54
-      ],
-      "updatedAt": 1796990637976,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Xtrackers Euro Stoxx 50       I"
-    },
-    {
-      "sym": "XAIX.DE",
-      "price": 195.4,
-      "d1": -1.72,
-      "w1": -3.29,
-      "hi52": -14.03,
-      "ytd": 26.41,
-      "spark": [
-        -2.37,
-        1.2,
-        0.89,
-        -1.28,
-        -1.72
-      ],
-      "updatedAt": 1796990637978,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": false,
-      "name": "Xtr.(IE)-Art.Int.+Big Data ETFR"
-    },
-    {
-      "sym": "XDWD.DE",
-      "price": 137.245,
-      "d1": -1.19,
-      "w1": -3.32,
-      "hi52": -5.31,
-      "ytd": 12.75,
-      "spark": [
-        -1.56,
-        -0.08,
-        0.58,
-        -1.11,
-        -1.19
-      ],
-      "updatedAt": 1796990637972,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Xtr.(IE) - MSCI World         R"
-    },
-    {
       "sym": "XNAS.DE",
-      "price": 56.01,
-      "d1": -1.16,
-      "w1": -3.35,
-      "hi52": -13.48,
-      "ytd": 12.67,
+      "price": 57.02,
+      "d1": 0.62,
+      "w1": -1.6,
+      "hi52": -11.92,
+      "ytd": 14.71,
       "spark": [
         -2.59,
         0.21,
         1.22,
         -1.03,
-        -1.16
+        0.62
       ],
-      "updatedAt": 1796990637974,
+      "updatedAt": 1797012217181,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Xtr.IE)Xtr.NASDAQ 100 ETF     R"
     },
     {
+      "sym": "XAIX.DE",
+      "price": 198.32,
+      "d1": -0.25,
+      "w1": -1.85,
+      "hi52": -12.75,
+      "ytd": 28.3,
+      "spark": [
+        -2.37,
+        1.2,
+        0.89,
+        -1.28,
+        -0.25
+      ],
+      "updatedAt": 1797012217186,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "Xtr.(IE)-Art.Int.+Big Data ETFR"
+    },
+    {
+      "sym": "XESX.DE",
+      "price": 63.16,
+      "d1": -0.71,
+      "w1": -2.12,
+      "hi52": -7.39,
+      "ytd": 6.6,
+      "spark": [
+        -0.33,
+        -0.14,
+        0.53,
+        -1.49,
+        -0.71
+      ],
+      "updatedAt": 1797012217184,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Xtrackers Euro Stoxx 50       I"
+    },
+    {
+      "sym": "XDWD.DE",
+      "price": 138.575,
+      "d1": -0.23,
+      "w1": -2.39,
+      "hi52": -4.39,
+      "ytd": 13.84,
+      "spark": [
+        -1.56,
+        -0.08,
+        0.58,
+        -1.11,
+        -0.23
+      ],
+      "updatedAt": 1797012217180,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Xtr.(IE) - MSCI World         R"
+    },
+    {
+      "sym": "EXS1.DE",
+      "price": 208.45,
+      "d1": -1.14,
+      "w1": -2.43,
+      "hi52": -6.29,
+      "ytd": 2.58,
+      "spark": [
+        -0.49,
+        -0.14,
+        0.85,
+        -1.52,
+        -1.14
+      ],
+      "updatedAt": 1797012217185,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "iShares Core DAX UCITS ETF DE I"
+    },
+    {
       "sym": "XMME.DE",
-      "price": 73.612,
-      "d1": -1.0,
-      "w1": -3.45,
-      "hi52": -15.41,
-      "ytd": 12.22,
+      "price": 74.378,
+      "d1": 0.03,
+      "w1": -2.45,
+      "hi52": -14.53,
+      "ytd": 13.39,
       "spark": [
         -2.42,
         0.08,
         1.27,
         -1.39,
-        -1.0
+        0.03
       ],
-      "updatedAt": 1796990637975,
+      "updatedAt": 1797012217182,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -534,19 +534,19 @@
   "portfolio_us_tech": [
     {
       "sym": "META",
-      "price": 649.34,
-      "d1": -0.28,
-      "w1": 3.48,
-      "hi52": -16.73,
-      "ytd": 0.09,
+      "price": 683.475,
+      "d1": 5.26,
+      "w1": 9.23,
+      "hi52": -12.35,
+      "ytd": 5.35,
       "spark": [
-        -0.29,
         3.98,
         1.54,
         -1.43,
-        -0.28
+        -0.28,
+        5.26
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220023,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -554,39 +554,59 @@
     },
     {
       "sym": "IBM",
-      "price": 278.38,
-      "d1": -1.84,
-      "w1": 1.35,
-      "hi52": -15.08,
-      "ytd": -1.88,
+      "price": 276.14,
+      "d1": -0.8,
+      "w1": 2.04,
+      "hi52": -15.77,
+      "ytd": -2.67,
       "spark": [
-        -1.48,
         -0.93,
         6.76,
         -0.91,
-        -1.84
+        -1.84,
+        -0.8
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220025,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "International Business Machines"
     },
     {
-      "sym": "KO",
-      "price": 95.18,
-      "d1": -0.94,
-      "w1": 0.35,
-      "hi52": -4.82,
-      "ytd": 41.16,
+      "sym": "AMZN",
+      "price": 252.995,
+      "d1": 1.24,
+      "w1": -0.6,
+      "hi52": -11.91,
+      "ytd": 11.7,
       "spark": [
-        0.92,
+        0.29,
+        1.63,
+        -0.72,
+        -2.97,
+        1.24
+      ],
+      "updatedAt": 1797012220022,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Amazon.com, Inc."
+    },
+    {
+      "sym": "KO",
+      "price": 94.7193,
+      "d1": -0.48,
+      "w1": -1.05,
+      "hi52": -5.28,
+      "ytd": 40.47,
+      "spark": [
         0.65,
         0.74,
         -1.0,
-        -0.94
+        -0.94,
+        -0.48
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220028,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": true,
@@ -594,59 +614,39 @@
     },
     {
       "sym": "AAPL",
-      "price": 341.43,
-      "d1": -3.08,
-      "w1": -1.56,
-      "hi52": -5.38,
-      "ytd": 26.42,
+      "price": 341.39,
+      "d1": -0.01,
+      "w1": -1.3,
+      "hi52": -5.39,
+      "ytd": 26.41,
       "spark": [
-        -0.28,
         1.04,
         1.31,
         -0.5,
-        -3.08
+        -3.08,
+        -0.01
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220020,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Apple Inc."
     },
     {
-      "sym": "AMZN",
-      "price": 249.89,
-      "d1": -2.97,
-      "w1": -3.44,
-      "hi52": -12.99,
-      "ytd": 10.33,
-      "spark": [
-        -1.65,
-        0.29,
-        1.63,
-        -0.72,
-        -2.97
-      ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Amazon.com, Inc."
-    },
-    {
       "sym": "EQIX",
-      "price": 978.38,
-      "d1": -3.66,
-      "w1": -3.78,
-      "hi52": -12.1,
-      "ytd": 30.65,
+      "price": 1000.75,
+      "d1": 2.29,
+      "w1": -1.36,
+      "hi52": -10.09,
+      "ytd": 33.63,
       "spark": [
-        -0.23,
         -0.66,
         -1.42,
         2.22,
-        -3.66
+        -3.66,
+        2.29
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220027,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -654,19 +654,19 @@
     },
     {
       "sym": "ANET",
-      "price": 188.07,
-      "d1": -3.55,
-      "w1": -6.5,
-      "hi52": -13.5,
-      "ytd": 40.77,
+      "price": 191.05,
+      "d1": 1.58,
+      "w1": -2.55,
+      "hi52": -12.12,
+      "ytd": 43.0,
       "spark": [
-        -2.54,
         -2.47,
         1.27,
         0.71,
-        -3.55
+        -3.55,
+        1.58
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220026,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -674,19 +674,19 @@
     },
     {
       "sym": "INTC",
-      "price": 53.28,
-      "d1": -7.42,
-      "w1": -15.51,
-      "hi52": -62.57,
-      "ytd": 35.3,
+      "price": 55.12,
+      "d1": 3.45,
+      "w1": -5.79,
+      "hi52": -61.28,
+      "ytd": 39.97,
       "spark": [
-        -7.22,
         -4.91,
         -0.52,
         3.97,
-        -7.42
+        -7.42,
+        3.45
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012220024,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -696,39 +696,39 @@
   "portfolio_software": [
     {
       "sym": "APPN",
-      "price": 54.96,
-      "d1": -0.69,
-      "w1": -2.4,
-      "hi52": -6.47,
-      "ytd": 61.36,
+      "price": 54.8,
+      "d1": -0.29,
+      "w1": -2.23,
+      "hi52": -6.74,
+      "ytd": 60.89,
       "spark": [
-        -0.46,
         -3.87,
         5.7,
         -2.83,
-        -0.69
+        -0.69,
+        -0.29
       ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": true,
+      "updatedAt": 1797012221617,
+      "ema_5_10": false,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "Appian Corporation"
     },
     {
       "sym": "ESTC",
-      "price": 78.86,
-      "d1": -5.74,
-      "w1": -2.57,
-      "hi52": -26.98,
-      "ytd": 8.68,
+      "price": 77.305,
+      "d1": -1.97,
+      "w1": -3.44,
+      "hi52": -28.42,
+      "ytd": 6.54,
       "spark": [
-        -1.09,
         -0.57,
         6.58,
         -1.39,
-        -5.74
+        -5.74,
+        -1.97
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012221616,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -736,20 +736,20 @@
     },
     {
       "sym": "CRWD",
-      "price": 234.57,
-      "d1": -4.79,
-      "w1": -13.64,
-      "hi52": -18.27,
-      "ytd": 106.86,
+      "price": 233.665,
+      "d1": -0.39,
+      "w1": -12.59,
+      "hi52": -18.58,
+      "ytd": 106.06,
       "spark": [
-        -1.59,
         -8.17,
         4.79,
         -4.22,
-        -4.79
+        -4.79,
+        -0.39
       ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": true,
+      "updatedAt": 1797012221614,
+      "ema_5_10": false,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "CrowdStrike Holdings, Inc."
@@ -758,19 +758,19 @@
   "portfolio_europe": [
     {
       "sym": "TUI1.DE",
-      "price": 7.348,
-      "d1": 1.41,
-      "w1": 7.84,
-      "hi52": -22.25,
-      "ytd": -18.03,
+      "price": 7.442,
+      "d1": 2.7,
+      "w1": 9.22,
+      "hi52": -21.25,
+      "ytd": -16.98,
       "spark": [
         1.12,
         -1.19,
         9.25,
         -2.58,
-        1.41
+        2.7
       ],
-      "updatedAt": 1796990643746,
+      "updatedAt": 1797012224766,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -778,19 +778,19 @@
     },
     {
       "sym": "ZAL.DE",
-      "price": 28.23,
-      "d1": 0.36,
-      "w1": -0.35,
-      "hi52": -7.23,
-      "ytd": 14.48,
+      "price": 28.22,
+      "d1": 0.32,
+      "w1": -0.39,
+      "hi52": -7.26,
+      "ytd": 14.44,
       "spark": [
         0.88,
         0.28,
         -0.03,
         -1.82,
-        0.36
+        0.32
       ],
-      "updatedAt": 1796990643745,
+      "updatedAt": 1797012224765,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": true,
@@ -798,241 +798,241 @@
     },
     {
       "sym": "DTE.DE",
-      "price": 26.88,
-      "d1": 0.19,
-      "w1": -1.97,
-      "hi52": -19.23,
-      "ytd": -0.25,
+      "price": 26.96,
+      "d1": 0.48,
+      "w1": -1.68,
+      "hi52": -18.99,
+      "ytd": 0.05,
       "spark": [
         -0.11,
         -1.06,
         -0.52,
         -0.48,
-        0.19
+        0.48
       ],
-      "updatedAt": 1796990643740,
+      "updatedAt": 1797012224760,
       "ema_5_10": false,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "DEUTSCHE TELEKOM AG           N"
     },
     {
+      "sym": "ASME.DE",
+      "price": 1212.0,
+      "d1": 2.42,
+      "w1": -1.86,
+      "hi52": -30.14,
+      "ytd": 23.61,
+      "spark": [
+        -1.05,
+        -0.03,
+        -1.8,
+        -1.35,
+        2.42
+      ],
+      "updatedAt": 1797012224762,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "ASML Holding N.V.             A"
+    },
+    {
       "sym": "MBG.DE",
-      "price": 36.37,
-      "d1": 0.71,
-      "w1": -2.96,
-      "hi52": -37.56,
-      "ytd": -37.15,
+      "price": 36.72,
+      "d1": 1.68,
+      "w1": -2.03,
+      "hi52": -36.96,
+      "ytd": -36.54,
       "spark": [
         0.09,
         -1.52,
         -0.37,
         -1.89,
-        0.71
+        1.68
       ],
-      "updatedAt": 1796990643739,
+      "updatedAt": 1797012224759,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Mercedes-Benz Group AG        N"
     },
     {
-      "sym": "SAP.DE",
-      "price": 182.88,
-      "d1": -1.99,
-      "w1": -4.28,
-      "hi52": -16.74,
-      "ytd": -7.91,
-      "spark": [
-        -0.96,
-        0.91,
-        1.19,
-        -3.43,
-        -1.99
-      ],
-      "updatedAt": 1796990643738,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "SAP SE                        I"
-    },
-    {
-      "sym": "ADS.DE",
-      "price": 163.05,
-      "d1": -1.15,
-      "w1": -4.98,
-      "hi52": -13.64,
-      "ytd": -0.77,
-      "spark": [
-        0.41,
-        -0.99,
-        -0.32,
-        -3.0,
-        -1.15
-      ],
-      "updatedAt": 1796990643744,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "adidas AG                     N"
-    },
-    {
       "sym": "IFX.DE",
-      "price": 44.65,
-      "d1": -2.07,
-      "w1": -5.06,
-      "hi52": -49.74,
-      "ytd": 17.58,
+      "price": 45.415,
+      "d1": -0.39,
+      "w1": -3.43,
+      "hi52": -48.87,
+      "ytd": 19.6,
       "spark": [
         -3.48,
         0.82,
         1.01,
         -1.36,
-        -2.07
+        -0.39
       ],
-      "updatedAt": 1796990643741,
+      "updatedAt": 1797012224761,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "INFINEON TECHNOLOGIES AG      N"
     },
     {
-      "sym": "ASME.DE",
-      "price": 1171.4,
-      "d1": -1.01,
-      "w1": -5.15,
-      "hi52": -32.48,
-      "ytd": 19.47,
+      "sym": "ADS.DE",
+      "price": 164.85,
+      "d1": -0.06,
+      "w1": -3.93,
+      "hi52": -12.69,
+      "ytd": 0.32,
       "spark": [
-        -1.05,
-        -0.03,
-        -1.8,
-        -1.35,
-        -1.01
+        0.41,
+        -0.99,
+        -0.32,
+        -3.0,
+        -0.06
       ],
-      "updatedAt": 1796990643742,
+      "updatedAt": 1797012224764,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
-      "name": "ASML Holding N.V.             A"
+      "name": "adidas AG                     N"
+    },
+    {
+      "sym": "SAP.DE",
+      "price": 183.12,
+      "d1": -1.86,
+      "w1": -4.16,
+      "hi52": -16.63,
+      "ytd": -7.79,
+      "spark": [
+        -0.96,
+        0.91,
+        1.19,
+        -3.43,
+        -1.86
+      ],
+      "updatedAt": 1797012224758,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "SAP SE                        I"
     }
   ],
   "portfolio_energy": [
     {
-      "sym": "XAD6.DE",
-      "price": 382.14,
-      "d1": -0.56,
-      "w1": -3.22,
-      "hi52": -59.83,
-      "ytd": -33.25,
-      "spark": [
-        -2.41,
-        0.41,
-        1.58,
-        -2.22,
-        -0.56
-      ],
-      "updatedAt": 1796990645863,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": false,
-      "name": "DB ETC PLC                    E"
-    },
-    {
-      "sym": "DD",
-      "price": 152.06,
-      "d1": -4.6,
-      "w1": -5.12,
-      "hi52": -6.48,
-      "ytd": 26.04,
-      "spark": [
-        0.28,
-        -2.03,
-        -0.94,
-        2.19,
-        -4.6
-      ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "DuPont de Nemours, Inc."
-    },
-    {
-      "sym": "URNU.DE",
-      "price": 15.424,
-      "d1": -1.19,
-      "w1": -5.79,
-      "hi52": -52.15,
-      "ytd": -34.49,
-      "spark": [
-        -3.96,
-        -0.64,
-        2.36,
-        -2.39,
-        -1.19
-      ],
-      "updatedAt": 1796990645862,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Glbl X-Glbl X URANIUM ETF     R"
-    },
-    {
       "sym": "CCJ",
-      "price": 62.6,
-      "d1": -5.02,
-      "w1": -8.04,
-      "hi52": -53.59,
-      "ytd": -36.32,
+      "price": 64.35,
+      "d1": 2.8,
+      "w1": -2.57,
+      "hi52": -52.29,
+      "ytd": -34.54,
       "spark": [
-        -2.97,
         -1.54,
         0.54,
         0.81,
-        -5.02
+        -5.02,
+        2.8
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012227419,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Cameco Corporation"
     },
     {
-      "sym": "FSLR",
-      "price": 140.74,
-      "d1": -3.81,
-      "w1": -8.15,
-      "hi52": -56.15,
-      "ytd": -48.7,
+      "sym": "DD",
+      "price": 155.02,
+      "d1": 1.95,
+      "w1": -3.55,
+      "hi52": -4.66,
+      "ytd": 28.5,
       "spark": [
-        -2.32,
+        -2.03,
+        -0.94,
+        2.19,
+        -4.6,
+        1.95
+      ],
+      "updatedAt": 1797012227420,
+      "ema_5_10": false,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "DuPont de Nemours, Inc."
+    },
+    {
+      "sym": "FSLR",
+      "price": 143.635,
+      "d1": 2.06,
+      "w1": -4.03,
+      "hi52": -55.25,
+      "ytd": -47.64,
+      "spark": [
         -1.68,
         -1.43,
         0.88,
-        -3.81
+        -3.81,
+        2.06
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012227416,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "First Solar, Inc."
     },
     {
-      "sym": "ALB",
-      "price": 78.16,
-      "d1": -4.5,
-      "w1": -8.86,
-      "hi52": -64.42,
-      "ytd": -45.24,
+      "sym": "XAD6.DE",
+      "price": 374.98,
+      "d1": -2.43,
+      "w1": -5.03,
+      "hi52": -60.58,
+      "ytd": -34.5,
       "spark": [
-        -1.17,
+        -2.41,
+        0.41,
+        1.58,
+        -2.22,
+        -2.43
+      ],
+      "updatedAt": 1797012227422,
+      "ema_5_10": true,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "DB ETC PLC                    E"
+    },
+    {
+      "sym": "URNU.DE",
+      "price": 15.49,
+      "d1": -0.77,
+      "w1": -5.39,
+      "hi52": -51.95,
+      "ytd": -34.21,
+      "spark": [
+        -3.96,
+        -0.64,
+        2.36,
+        -2.39,
+        -0.77
+      ],
+      "updatedAt": 1797012227421,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Glbl X-Glbl X URANIUM ETF     R"
+    },
+    {
+      "sym": "ALB",
+      "price": 79.1382,
+      "d1": 1.25,
+      "w1": -6.63,
+      "hi52": -63.98,
+      "ytd": -44.55,
+      "spark": [
         -0.4,
         -5.58,
         2.67,
-        -4.5
+        -4.5,
+        1.25
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012227417,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1042,19 +1042,19 @@
   "portfolio_watchlist": [
     {
       "sym": "0291.HK",
-      "price": 23.24,
-      "d1": 0.87,
-      "w1": 10.04,
-      "hi52": -12.15,
-      "ytd": -7.99,
+      "price": 23.04,
+      "d1": 3.69,
+      "w1": 11.2,
+      "hi52": -12.91,
+      "ytd": -8.78,
       "spark": [
+        1.93,
         5.87,
         0.81,
         -1.42,
-        3.69,
-        0.87
+        3.69
       ],
-      "updatedAt": 1796990650189,
+      "updatedAt": 1796860800000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1062,99 +1062,79 @@
     },
     {
       "sym": "IMB.L",
-      "price": 3657.0,
-      "d1": 2.96,
-      "w1": 1.7,
-      "hi52": -0.38,
-      "ytd": 17.09,
+      "price": 3666.0,
+      "d1": 3.21,
+      "w1": 1.95,
+      "hi52": -0.35,
+      "ytd": 17.38,
       "spark": [
         0.83,
         -0.72,
         -2.25,
         0.94,
-        2.96
+        3.21
       ],
-      "updatedAt": 1796990653409,
+      "updatedAt": 1797012238623,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "IMPERIAL BRANDS PLC ORD 10P"
     },
     {
-      "sym": "PTP.DE",
-      "price": 1.8,
-      "d1": 4.65,
-      "w1": 0.0,
-      "hi52": -51.35,
-      "ytd": 16.88,
-      "spark": [
-        -3.89,
-        0.0,
-        2.89,
-        -3.37,
-        4.65
-      ],
-      "updatedAt": 1796990653415,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Pentixapharm Holding AG       N"
-    },
-    {
-      "sym": "EXI5.DE",
-      "price": 13.8,
-      "d1": 0.26,
-      "w1": -0.55,
-      "hi52": -8.24,
-      "ytd": 3.59,
-      "spark": [
-        0.3,
-        -0.5,
-        0.1,
-        -0.71,
-        0.26
-      ],
-      "updatedAt": 1796990650178,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "iSh.ST.Eu.600 Real Es.U.ETF DEI"
-    },
-    {
       "sym": "RR.L",
-      "price": 1396.0,
-      "d1": -1.26,
-      "w1": -0.73,
-      "hi52": -11.98,
-      "ytd": 16.63,
+      "price": 1424.6,
+      "d1": 0.76,
+      "w1": 1.31,
+      "hi52": -10.18,
+      "ytd": 19.02,
       "spark": [
         -2.15,
         0.6,
         2.23,
         -0.08,
-        -1.26
+        0.76
       ],
-      "updatedAt": 1796990653418,
+      "updatedAt": 1797012238632,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH"
     },
     {
+      "sym": "EXI5.DE",
+      "price": 13.898,
+      "d1": 0.97,
+      "w1": 0.16,
+      "hi52": -7.59,
+      "ytd": 4.33,
+      "spark": [
+        0.3,
+        -0.5,
+        0.1,
+        -0.71,
+        0.97
+      ],
+      "updatedAt": 1797012233780,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "iSh.ST.Eu.600 Real Es.U.ETF DEI"
+    },
+    {
       "sym": "XDRE.DE",
-      "price": 30.79,
-      "d1": 0.03,
-      "w1": -0.96,
-      "hi52": -2.96,
-      "ytd": 16.74,
+      "price": 31.07,
+      "d1": 0.94,
+      "w1": -0.06,
+      "hi52": -2.08,
+      "ytd": 17.8,
       "spark": [
         -0.35,
         -0.44,
         -0.13,
         -0.08,
-        0.03
+        0.94
       ],
-      "updatedAt": 1796990650181,
+      "updatedAt": 1797012233783,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1162,423 +1142,463 @@
     },
     {
       "sym": "PUIG.MC",
-      "price": 22.18,
-      "d1": -0.54,
-      "w1": -1.16,
-      "hi52": -3.82,
-      "ytd": 53.37,
+      "price": 22.32,
+      "d1": 0.09,
+      "w1": -0.53,
+      "hi52": -3.21,
+      "ytd": 54.33,
       "spark": [
         1.6,
         0.09,
         0.0,
         -2.28,
-        -0.54
+        0.09
       ],
-      "updatedAt": 1796990653416,
+      "updatedAt": 1797012238630,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "PUIG BRANDS, S.A. CLASE B"
     },
     {
-      "sym": "EL.PA",
-      "price": 169.05,
-      "d1": -0.82,
-      "w1": -1.54,
-      "hi52": -39.79,
-      "ytd": -34.82,
+      "sym": "PTP.DE",
+      "price": 1.785,
+      "d1": 3.78,
+      "w1": -0.83,
+      "hi52": -51.76,
+      "ytd": 15.91,
       "spark": [
-        -0.17,
-        -0.58,
-        1.76,
-        -1.7,
-        -0.82
+        -3.89,
+        0.0,
+        2.89,
+        -3.37,
+        3.78
       ],
-      "updatedAt": 1796990650193,
+      "updatedAt": 1797012238628,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
-      "name": "ESSILORLUXOTTICA"
-    },
-    {
-      "sym": "HDD.DE",
-      "price": 0.998,
-      "d1": -0.05,
-      "w1": -1.58,
-      "hi52": -52.81,
-      "ytd": -51.32,
-      "spark": [
-        0.99,
-        -2.34,
-        1.4,
-        -1.53,
-        -0.05
-      ],
-      "updatedAt": 1796990653407,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "HEIDELBERGER DRUCKMASCHINEN AGI"
-    },
-    {
-      "sym": "FIE.DE",
-      "price": 41.65,
-      "d1": 0.24,
-      "w1": -1.88,
-      "hi52": -10.16,
-      "ytd": -1.31,
-      "spark": [
-        0.82,
-        -0.47,
-        -0.7,
-        -1.77,
-        0.24
-      ],
-      "updatedAt": 1796990650194,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Fielmann Group AG             I"
-    },
-    {
-      "sym": "BRK-B",
-      "price": 563.55,
-      "d1": -1.39,
-      "w1": -1.9,
-      "hi52": -5.59,
-      "ytd": 13.42,
-      "spark": [
-        1.3,
-        -0.97,
-        0.19,
-        -1.02,
-        -1.39
-      ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": true,
-      "name": "Berkshire Hathaway Inc. New"
-    },
-    {
-      "sym": "VH2.DE",
-      "price": 82.5,
-      "d1": -3.45,
-      "w1": -2.08,
-      "hi52": -18.53,
-      "ytd": -0.93,
-      "spark": [
-        1.66,
-        -3.97,
-        0.85,
-        3.01,
-        -3.45
-      ],
-      "updatedAt": 1796990650196,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "Friedrich Vorwerk Group SE    I"
-    },
-    {
-      "sym": "IS3U.DE",
-      "price": 64.24,
-      "d1": -1.73,
-      "w1": -2.68,
-      "hi52": -6.93,
-      "ytd": 2.59,
-      "spark": [
-        -0.02,
-        -0.3,
-        0.68,
-        -1.33,
-        -1.73
-      ],
-      "updatedAt": 1796990650172,
-      "ema_5_10": false,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "iShsIV-MSCI France UCITS ETF  R"
-    },
-    {
-      "sym": "QDVW.DE",
-      "price": 8.484,
-      "d1": -0.97,
-      "w1": -3.08,
-      "hi52": -3.74,
-      "ytd": 21.95,
-      "spark": [
-        -1.2,
-        0.2,
-        0.1,
-        -1.24,
-        -0.97
-      ],
-      "updatedAt": 1796990650173,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": true,
-      "name": "iShsII-MSCI Wld Qua.Div.Adv.UER"
+      "name": "Pentixapharm Holding AG       N"
     },
     {
       "sym": "GXI.DE",
-      "price": 33.22,
-      "d1": -3.04,
-      "w1": -3.43,
-      "hi52": -5.89,
-      "ytd": 19.5,
+      "price": 34.06,
+      "d1": -0.58,
+      "w1": -0.99,
+      "hi52": -3.51,
+      "ytd": 22.52,
       "spark": [
         1.63,
         -2.46,
         0.0,
         0.47,
-        -3.04
+        -0.58
       ],
-      "updatedAt": 1796990653405,
+      "updatedAt": 1797012238619,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "Gerresheimer AG               I"
     },
     {
-      "sym": "QDVA.DE",
-      "price": 16.462,
-      "d1": -1.71,
-      "w1": -3.62,
-      "hi52": -22.05,
-      "ytd": 11.24,
+      "sym": "EL.PA",
+      "price": 169.95,
+      "d1": -0.29,
+      "w1": -1.02,
+      "hi52": -39.47,
+      "ytd": -34.48,
       "spark": [
-        -2.32,
-        0.36,
-        0.93,
-        -0.9,
-        -1.71
+        -0.17,
+        -0.58,
+        1.76,
+        -1.7,
+        -0.29
       ],
-      "updatedAt": 1796990650176,
+      "updatedAt": 1797012233795,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "ESSILORLUXOTTICA"
+    },
+    {
+      "sym": "IS3U.DE",
+      "price": 65.14,
+      "d1": -0.35,
+      "w1": -1.32,
+      "hi52": -5.62,
+      "ytd": 4.02,
+      "spark": [
+        -0.02,
+        -0.3,
+        0.68,
+        -1.33,
+        -0.35
+      ],
+      "updatedAt": 1797012233774,
       "ema_5_10": true,
       "ema_5_15": true,
-      "ema_uptrend": false,
-      "name": "iShsIV-Edge MSCI USA M.F.U.ETFR"
-    },
-    {
-      "sym": "KGX.DE",
-      "price": 30.66,
-      "d1": -1.79,
-      "w1": -3.71,
-      "hi52": -55.86,
-      "ytd": -55.44,
-      "spark": [
-        -2.14,
-        1.41,
-        1.49,
-        -2.65,
-        -1.79
-      ],
-      "updatedAt": 1796990653411,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "KION GROUP AG                 I"
-    },
-    {
-      "sym": "XDWT.DE",
-      "price": 111.46,
-      "d1": -1.43,
-      "w1": -3.73,
-      "hi52": -20.28,
-      "ytd": 11.26,
-      "spark": [
-        -3.09,
-        0.78,
-        1.4,
-        -1.38,
-        -1.43
-      ],
-      "updatedAt": 1796990650175,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Xtr.(IE)-MSCI Wo.Inform.Techn.R"
-    },
-    {
-      "sym": "LIN",
-      "price": 507.98,
-      "d1": -2.3,
-      "w1": -3.82,
-      "hi52": -6.75,
-      "ytd": 19.91,
-      "spark": [
-        0.15,
-        -1.28,
-        -0.91,
-        0.49,
-        -2.3
-      ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": false,
-      "ema_5_15": false,
       "ema_uptrend": true,
-      "name": "Linde plc"
+      "name": "iShsIV-MSCI France UCITS ETF  R"
     },
     {
-      "sym": "ZPRV.DE",
-      "price": 81.61,
-      "d1": -1.25,
-      "w1": -3.86,
-      "hi52": -4.87,
-      "ytd": 22.08,
+      "sym": "FIE.DE",
+      "price": 41.8,
+      "d1": 0.6,
+      "w1": -1.53,
+      "hi52": -9.83,
+      "ytd": -0.95,
       "spark": [
-        -1.64,
-        -0.78,
         0.82,
-        -1.07,
-        -1.25
+        -0.47,
+        -0.7,
+        -1.77,
+        0.6
       ],
-      "updatedAt": 1796990650180,
+      "updatedAt": 1797012233796,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
-      "name": "SS SPDR MSCI USA SC.Val.W.UETFR"
-    },
-    {
-      "sym": "IUS3.DE",
-      "price": 99.41,
-      "d1": -1.52,
-      "w1": -4.38,
-      "hi52": -6.33,
-      "ytd": 19.05,
-      "spark": [
-        -1.9,
-        -0.78,
-        0.83,
-        -1.06,
-        -1.52
-      ],
-      "updatedAt": 1796990650177,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "iShsIII -S&P Sm.Cap 600 U.ETF R"
-    },
-    {
-      "sym": "DOU.DE",
-      "price": 6.44,
-      "d1": 3.87,
-      "w1": -4.45,
-      "hi52": -51.43,
-      "ytd": -47.64,
-      "spark": [
-        -1.19,
-        0.15,
-        -8.85,
-        1.97,
-        3.87
-      ],
-      "updatedAt": 1796990650191,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "Douglas AG                    N"
-    },
-    {
-      "sym": "ADYEN.AS",
-      "price": 805.8,
-      "d1": -1.44,
-      "w1": -4.5,
-      "hi52": -45.74,
-      "ytd": -42.33,
-      "spark": [
-        0.5,
-        0.67,
-        -1.15,
-        -3.12,
-        -1.44
-      ],
-      "updatedAt": 1796990650182,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "ADYEN"
+      "name": "Fielmann Group AG             I"
     },
     {
       "sym": "ASML.AS",
-      "price": 1171.4,
-      "d1": -1.15,
-      "w1": -5.15,
-      "hi52": -32.55,
-      "ytd": 19.49,
+      "price": 1214.8,
+      "d1": 2.51,
+      "w1": -1.64,
+      "hi52": -30.05,
+      "ytd": 23.92,
       "spark": [
         -1.0,
         0.03,
         -1.88,
         -1.25,
-        -1.15
+        2.51
       ],
-      "updatedAt": 1796990650184,
+      "updatedAt": 1797012233785,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "ASML HOLDING"
     },
     {
-      "sym": "HXL",
-      "price": 75.13,
-      "d1": -4.67,
-      "w1": -5.39,
-      "hi52": -32.49,
-      "ytd": -1.48,
+      "sym": "DOU.DE",
+      "price": 6.62,
+      "d1": 6.77,
+      "w1": -1.78,
+      "hi52": -50.08,
+      "ytd": -46.18,
       "spark": [
-        -1.4,
+        -1.19,
+        0.15,
+        -8.85,
+        1.97,
+        6.77
+      ],
+      "updatedAt": 1797012233793,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Douglas AG                    N"
+    },
+    {
+      "sym": "HDD.DE",
+      "price": 0.996,
+      "d1": -0.25,
+      "w1": -1.78,
+      "hi52": -52.91,
+      "ytd": -51.41,
+      "spark": [
+        0.99,
+        -2.34,
+        1.4,
+        -1.53,
+        -0.25
+      ],
+      "updatedAt": 1797012238621,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "HEIDELBERGER DRUCKMASCHINEN AGI"
+    },
+    {
+      "sym": "HXL",
+      "price": 76.87,
+      "d1": 2.32,
+      "w1": -1.83,
+      "hi52": -30.93,
+      "ytd": 0.8,
+      "spark": [
         -1.62,
         1.54,
         0.75,
-        -4.67
+        -4.67,
+        2.32
       ],
-      "updatedAt": 1796860800000,
+      "updatedAt": 1797012238622,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "Hexcel Corporation"
     },
     {
+      "sym": "XDWT.DE",
+      "price": 113.06,
+      "d1": -0.02,
+      "w1": -2.35,
+      "hi52": -19.14,
+      "ytd": 12.86,
+      "spark": [
+        -3.09,
+        0.78,
+        1.4,
+        -1.38,
+        -0.02
+      ],
+      "updatedAt": 1797012233776,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Xtr.(IE)-MSCI Wo.Inform.Techn.R"
+    },
+    {
+      "sym": "QDVW.DE",
+      "price": 8.546,
+      "d1": -0.25,
+      "w1": -2.38,
+      "hi52": -3.04,
+      "ytd": 22.84,
+      "spark": [
+        -1.2,
+        0.2,
+        0.1,
+        -1.24,
+        -0.25
+      ],
+      "updatedAt": 1797012233775,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": true,
+      "name": "iShsII-MSCI Wld Qua.Div.Adv.UER"
+    },
+    {
+      "sym": "ZPRV.DE",
+      "price": 82.68,
+      "d1": 0.05,
+      "w1": -2.6,
+      "hi52": -3.63,
+      "ytd": 23.68,
+      "spark": [
+        -1.64,
+        -0.78,
+        0.82,
+        -1.07,
+        0.05
+      ],
+      "updatedAt": 1797012233782,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "SS SPDR MSCI USA SC.Val.W.UETFR"
+    },
+    {
+      "sym": "QDVA.DE",
+      "price": 16.616,
+      "d1": -0.79,
+      "w1": -2.72,
+      "hi52": -21.33,
+      "ytd": 12.29,
+      "spark": [
+        -2.32,
+        0.36,
+        0.93,
+        -0.9,
+        -0.79
+      ],
+      "updatedAt": 1797012233777,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "iShsIV-Edge MSCI USA M.F.U.ETFR"
+    },
+    {
+      "sym": "IUS3.DE",
+      "price": 100.96,
+      "d1": 0.02,
+      "w1": -2.89,
+      "hi52": -4.87,
+      "ytd": 20.9,
+      "spark": [
+        -1.9,
+        -0.78,
+        0.83,
+        -1.06,
+        0.02
+      ],
+      "updatedAt": 1797012233779,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": true,
+      "name": "iShsIII -S&P Sm.Cap 600 U.ETF R"
+    },
+    {
+      "sym": "VH2.DE",
+      "price": 81.8,
+      "d1": -4.27,
+      "w1": -2.91,
+      "hi52": -19.22,
+      "ytd": -1.77,
+      "spark": [
+        1.66,
+        -3.97,
+        0.85,
+        3.01,
+        -4.27
+      ],
+      "updatedAt": 1797012233798,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "Friedrich Vorwerk Group SE    I"
+    },
+    {
+      "sym": "NCH2.DE",
+      "price": 6.975,
+      "d1": 1.16,
+      "w1": -3.12,
+      "hi52": -27.49,
+      "ytd": -21.45,
+      "spark": [
+        -2.99,
+        -2.51,
+        1.54,
+        -0.29,
+        1.16
+      ],
+      "updatedAt": 1797012238634,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "thyssenkrupp nucera AG&Co.KGaAI"
+    },
+    {
+      "sym": "BRK-B",
+      "price": 562.315,
+      "d1": -0.22,
+      "w1": -3.37,
+      "hi52": -5.8,
+      "ytd": 13.18,
+      "spark": [
+        -0.97,
+        0.19,
+        -1.02,
+        -1.39,
+        -0.22
+      ],
+      "updatedAt": 1797012233786,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "Berkshire Hathaway Inc. New"
+    },
+    {
+      "sym": "LIN",
+      "price": 510.84,
+      "d1": 0.56,
+      "w1": -3.42,
+      "hi52": -6.22,
+      "ytd": 20.59,
+      "spark": [
+        -1.28,
+        -0.91,
+        0.49,
+        -2.3,
+        0.56
+      ],
+      "updatedAt": 1797012238626,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": true,
+      "name": "Linde plc"
+    },
+    {
+      "sym": "ADYEN.AS",
+      "price": 809.6,
+      "d1": -0.98,
+      "w1": -4.05,
+      "hi52": -45.48,
+      "ytd": -42.06,
+      "spark": [
+        0.5,
+        0.67,
+        -1.15,
+        -3.12,
+        -0.98
+      ],
+      "updatedAt": 1797012233784,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "ADYEN"
+    },
+    {
+      "sym": "KGX.DE",
+      "price": 30.44,
+      "d1": -2.5,
+      "w1": -4.4,
+      "hi52": -56.17,
+      "ytd": -55.76,
+      "spark": [
+        -2.14,
+        1.41,
+        1.49,
+        -2.65,
+        -2.5
+      ],
+      "updatedAt": 1797012238625,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "KION GROUP AG                 I"
+    },
+    {
       "sym": "IQQH.DE",
-      "price": 7.606,
-      "d1": -0.35,
-      "w1": -5.49,
-      "hi52": -34.77,
-      "ytd": -8.4,
+      "price": 7.659,
+      "d1": 0.34,
+      "w1": -4.83,
+      "hi52": -34.32,
+      "ytd": -7.76,
       "spark": [
         -3.18,
         -1.81,
         1.15,
         -1.37,
-        -0.35
+        0.34
       ],
-      "updatedAt": 1796990650171,
+      "updatedAt": 1797012233773,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "iShsII-Gl.Clean Ener.Tra.U.ETFR"
     },
     {
-      "sym": "NCH2.DE",
-      "price": 6.79,
-      "d1": -1.52,
-      "w1": -5.69,
-      "hi52": -29.42,
-      "ytd": -23.54,
+      "sym": "QBTS",
+      "price": 8.99,
+      "d1": -2.71,
+      "w1": -5.47,
+      "hi52": -72.24,
+      "ytd": -68.04,
       "spark": [
-        -2.99,
-        -2.51,
-        1.54,
-        -0.29,
-        -1.52
+        3.68,
+        -1.42,
+        2.57,
+        -7.32,
+        -2.71
       ],
-      "updatedAt": 1796990653420,
-      "ema_5_10": false,
-      "ema_5_15": false,
+      "updatedAt": 1797012233792,
+      "ema_5_10": true,
+      "ema_5_15": true,
       "ema_uptrend": false,
-      "name": "thyssenkrupp nucera AG&Co.KGaAI"
+      "name": "D-Wave Quantum Inc."
     },
     {
       "sym": "BRN.AX",
@@ -1594,7 +1614,7 @@
         -3.0,
         -1.03
       ],
-      "updatedAt": 1796990650188,
+      "updatedAt": 1797012233789,
       "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1602,61 +1622,41 @@
     },
     {
       "sym": "HABA.DE",
-      "price": 3.32,
-      "d1": -1.92,
-      "w1": -10.03,
-      "hi52": -32.46,
-      "ytd": -19.02,
+      "price": 3.37,
+      "d1": -0.44,
+      "w1": -8.67,
+      "hi52": -31.45,
+      "ytd": -17.8,
       "spark": [
         -1.63,
         -2.75,
         -0.28,
         -3.84,
-        -1.92
+        -0.44
       ],
-      "updatedAt": 1796990653406,
+      "updatedAt": 1797012238620,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
       "name": "HAMBORNER REIT AG             N"
-    },
-    {
-      "sym": "QBTS",
-      "price": 9.24,
-      "d1": -7.32,
-      "w1": -13.16,
-      "hi52": -71.47,
-      "ytd": -67.15,
-      "spark": [
-        -10.62,
-        3.68,
-        -1.42,
-        2.57,
-        -7.32
-      ],
-      "updatedAt": 1796860800000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "D-Wave Quantum Inc."
     }
   ],
   "crypto": [
     {
       "sym": "BTC-EUR",
-      "price": 43262.3516,
-      "d1": -0.68,
-      "w1": 0.88,
-      "hi52": -48.53,
-      "ytd": -42.71,
+      "price": 43610.9414,
+      "d1": 0.12,
+      "w1": 1.69,
+      "hi52": -48.12,
+      "ytd": -42.24,
       "spark": [
         1.67,
         -0.16,
         6.36,
         -5.92,
-        -0.68
+        0.12
       ],
-      "updatedAt": 1796990654786,
+      "updatedAt": 1797012240385,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1664,19 +1664,19 @@
     },
     {
       "sym": "ETH-EUR",
-      "price": 1345.7,
-      "d1": 0.01,
-      "w1": 1.74,
-      "hi52": -53.84,
-      "ytd": -47.3,
+      "price": 1342.04,
+      "d1": -0.26,
+      "w1": 1.47,
+      "hi52": -53.96,
+      "ytd": -47.44,
       "spark": [
         0.29,
         -0.86,
         5.41,
         -2.93,
-        0.01
+        -0.26
       ],
-      "updatedAt": 1796990654787,
+      "updatedAt": 1797012240386,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1684,19 +1684,19 @@
     },
     {
       "sym": "SOL-EUR",
-      "price": 53.05,
-      "d1": -1.36,
-      "w1": -6.27,
-      "hi52": -58.28,
-      "ytd": -50.82,
+      "price": 52.87,
+      "d1": -1.7,
+      "w1": -6.59,
+      "hi52": -58.42,
+      "ytd": -50.99,
       "spark": [
         -3.72,
         0.74,
         4.34,
         -6.11,
-        -1.36
+        -1.7
       ],
-      "updatedAt": 1796990654788,
+      "updatedAt": 1797012240388,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1704,19 +1704,19 @@
     },
     {
       "sym": "XRP-EUR",
-      "price": 0.7208,
-      "d1": -0.61,
-      "w1": 1.29,
-      "hi52": -64.94,
-      "ytd": -54.9,
+      "price": 0.713,
+      "d1": -1.69,
+      "w1": 0.19,
+      "hi52": -65.32,
+      "ytd": -55.38,
       "spark": [
         1.84,
         0.19,
         3.16,
         -3.18,
-        -0.61
+        -1.69
       ],
-      "updatedAt": 1796990654789,
+      "updatedAt": 1797012240389,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -2035,24 +2035,76 @@
         "n": "Advanced Micro Devices Inc",
         "w": 3.55
       }
+    ],
+    "URNU.DE": [
+      {
+        "s": "CCO.TO",
+        "n": "Cameco Corp",
+        "w": 15.47
+      },
+      {
+        "s": "NXE.TO",
+        "n": "NexGen Energy Ltd",
+        "w": 8.65
+      },
+      {
+        "s": "KAP",
+        "n": "National Atomic Co Kazatomprom JSC GDR - Regulation S",
+        "w": 6.61
+      },
+      {
+        "s": "OKLO",
+        "n": "Oklo Inc Class A Shares",
+        "w": 5.87
+      },
+      {
+        "s": "UEC",
+        "n": "Uranium Energy Corp",
+        "w": 5.58
+      },
+      {
+        "s": "PDN.AX",
+        "n": "Paladin Energy Ltd",
+        "w": 3.75
+      },
+      {
+        "s": "DML.TO",
+        "n": "Denison Mines Corp",
+        "w": 3.37
+      },
+      {
+        "s": "8001.T",
+        "n": "ITOCHU Corp",
+        "w": 3.31
+      },
+      {
+        "s": "YCA.L",
+        "n": "Yellow Cake PLC Ordinary Shares",
+        "w": 3.1
+      },
+      {
+        "s": "LEU",
+        "n": "Centrus Energy Corp Class A",
+        "w": 2.98
+      }
     ]
   },
   "breadth": {
     "fear_greed": {
-      "score": 24.1,
-      "rating": "Extreme Fear"
+      "score": 25.3,
+      "rating": "Fear"
     },
     "naaim": null,
     "advance_decline": {
-      "advancers": 29,
-      "decliners": 474
+      "advancers": 334,
+      "decliners": 168
     },
     "new_high_low": {
-      "new_highs": 6,
-      "new_lows": 15
+      "new_highs": 9,
+      "new_lows": 13
     },
-    "pct_above_sma20": 23.5,
-    "pct_above_sma50": 42.7,
+    "pct_above_sma20": 33.2,
+    "pct_above_sma50": 45.9,
     "pct_above_sma200": 53.4
   },
   "etfmain": [
