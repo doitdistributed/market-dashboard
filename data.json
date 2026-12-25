@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-24T18:02:52Z",
+  "generated_at": "2026-12-25T00:05:21Z",
   "futures": [],
   "dxvix": [
     {
       "sym": "DX-Y.NYB",
-      "price": 106.078,
-      "d1": -0.27,
-      "w1": 0.03,
-      "hi52": -0.54,
-      "ytd": 7.78,
+      "price": 106.064,
+      "d1": -0.29,
+      "w1": 0.01,
+      "hi52": -0.55,
+      "ytd": 7.77,
       "spark": [
         0.23,
         -0.12,
         -0.05,
         0.25,
-        -0.27
+        -0.29
       ],
-      "updatedAt": 1798135411173,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -24,19 +24,19 @@
     },
     {
       "sym": "^VIX",
-      "price": 14.99,
-      "d1": -4.4,
-      "w1": -26.45,
-      "hi52": -62.55,
-      "ytd": 3.31,
+      "price": 14.82,
+      "d1": -5.48,
+      "w1": -27.28,
+      "hi52": -62.98,
+      "ytd": 2.14,
       "spark": [
         -14.67,
         -2.24,
         2.06,
         -9.63,
-        -4.4
+        -5.48
       ],
-      "updatedAt": 1798135411175,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -46,19 +46,19 @@
   "metals": [
     {
       "sym": "GC=F",
-      "price": 3642.8,
-      "d1": 0.67,
-      "w1": -2.46,
-      "hi52": -34.79,
-      "ytd": -15.86,
+      "price": 3646.7,
+      "d1": 0.78,
+      "w1": -2.35,
+      "hi52": -34.72,
+      "ytd": -15.77,
       "spark": [
         -1.52,
         -1.14,
         -0.79,
         0.31,
-        0.67
+        0.78
       ],
-      "updatedAt": 1798135415153,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -66,19 +66,19 @@
     },
     {
       "sym": "SI=F",
-      "price": 42.61,
-      "d1": 2.77,
-      "w1": -1.64,
-      "hi52": -64.87,
-      "ytd": -39.61,
+      "price": 42.753,
+      "d1": 3.12,
+      "w1": -1.31,
+      "hi52": -64.75,
+      "ytd": -39.41,
       "spark": [
         -1.33,
         -1.92,
         -2.26,
         1.18,
-        2.77
+        3.12
       ],
-      "updatedAt": 1798135415154,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -86,19 +86,19 @@
     },
     {
       "sym": "HG=F",
-      "price": 5.51,
-      "d1": 1.83,
-      "w1": 1.82,
-      "hi52": -19.33,
-      "ytd": -2.3,
+      "price": 5.5135,
+      "d1": 1.89,
+      "w1": 1.88,
+      "hi52": -19.28,
+      "ytd": -2.24,
       "spark": [
         -0.53,
         0.61,
         -0.51,
         0.42,
-        1.83
+        1.89
       ],
-      "updatedAt": 1798135415156,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -106,19 +106,19 @@
     },
     {
       "sym": "PL=F",
-      "price": 1376.0,
-      "d1": 2.39,
-      "w1": 4.26,
-      "hi52": -51.76,
-      "ytd": -35.27,
+      "price": 1378.4,
+      "d1": 2.57,
+      "w1": 4.44,
+      "hi52": -51.68,
+      "ytd": -35.16,
       "spark": [
         0.1,
         -0.37,
         -0.93,
         3.06,
-        2.39
+        2.57
       ],
-      "updatedAt": 1798135415157,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -126,19 +126,19 @@
     },
     {
       "sym": "PA=F",
-      "price": 926.5,
-      "d1": 2.08,
-      "w1": 1.46,
-      "hi52": -57.3,
-      "ytd": -44.45,
+      "price": 929.6,
+      "d1": 2.42,
+      "w1": 1.8,
+      "hi52": -57.16,
+      "ytd": -44.27,
       "spark": [
         -0.56,
         -0.46,
         -1.98,
         2.44,
-        2.08
+        2.42
       ],
-      "updatedAt": 1798135415159,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -148,19 +148,19 @@
   "commod": [
     {
       "sym": "CL=F",
-      "price": 80.69,
-      "d1": -0.74,
-      "w1": -1.01,
-      "hi52": -32.47,
-      "ytd": 40.77,
+      "price": 80.93,
+      "d1": -0.44,
+      "w1": -0.71,
+      "hi52": -32.26,
+      "ytd": 41.19,
       "spark": [
         -0.32,
         0.85,
         2.93,
         -3.62,
-        -0.74
+        -0.44
       ],
-      "updatedAt": 1798135416610,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -168,19 +168,19 @@
     },
     {
       "sym": "NG=F",
-      "price": 3.12,
-      "d1": -11.94,
-      "w1": -13.5,
-      "hi52": -60.14,
-      "ytd": -13.76,
+      "price": 3.125,
+      "d1": -11.8,
+      "w1": -13.36,
+      "hi52": -60.07,
+      "ytd": -13.63,
       "spark": [
         -1.0,
         -2.02,
         2.29,
         -1.01,
-        -11.94
+        -11.8
       ],
-      "updatedAt": 1798135416612,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -200,7 +200,7 @@
         -3.59,
         -1.05
       ],
-      "updatedAt": 1798135416614,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -222,26 +222,26 @@
         1.7,
         0.0
       ],
-      "updatedAt": 1798135417893,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true
     },
     {
       "sym": "^TYX",
-      "price": 5.434,
-      "d1": 0.8,
-      "w1": 7.0,
-      "hi52": -29.8,
-      "ytd": 57.0,
+      "price": 5.432,
+      "d1": 0.6,
+      "w1": 6.8,
+      "hi52": -30.0,
+      "ytd": 56.8,
       "spark": [
         0.8,
         2.7,
         1.1,
         1.6,
-        0.8
+        0.6
       ],
-      "updatedAt": 1798135417894,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true
@@ -290,17 +290,17 @@
     },
     {
       "sym": "^NSEI",
-      "price": 25280.4004,
-      "d1": -0.96,
-      "w1": -1.48,
-      "hi52": -4.14,
-      "ytd": -3.31,
+      "price": 25526.0,
+      "d1": 0.24,
+      "w1": -0.55,
+      "hi52": -3.21,
+      "ytd": -2.37,
       "spark": [
+        -0.03,
         0.27,
         -0.65,
         -0.38,
-        0.24,
-        -0.96
+        0.24
       ],
       "updatedAt": 1798107068000,
       "ema_5_10": false,
@@ -350,17 +350,17 @@
     },
     {
       "sym": "^FTSE",
-      "price": 10938.0,
-      "d1": 0.28,
-      "w1": 3.22,
-      "hi52": -0.79,
-      "ytd": 9.92,
+      "price": 10907.4004,
+      "d1": 0.97,
+      "w1": 3.91,
+      "hi52": -1.07,
+      "ytd": 9.61,
       "spark": [
+        0.95,
         0.84,
         0.64,
         0.45,
-        0.97,
-        0.28
+        0.97
       ],
       "updatedAt": 1798129681000,
       "ema_5_10": true,
@@ -370,17 +370,17 @@
     },
     {
       "sym": "^FCHI",
-      "price": 8382.2002,
-      "d1": 0.32,
-      "w1": 3.81,
-      "hi52": -4.26,
-      "ytd": 2.28,
+      "price": 8355.6797,
+      "d1": 1.07,
+      "w1": 4.28,
+      "hi52": -4.56,
+      "ytd": 1.96,
       "spark": [
+        0.77,
         0.99,
         0.82,
         0.55,
-        1.07,
-        0.32
+        1.07
       ],
       "updatedAt": 1798131902000,
       "ema_5_10": true,
@@ -534,19 +534,19 @@
   "portfolio_us_tech": [
     {
       "sym": "ANET",
-      "price": 234.56,
-      "d1": 1.18,
-      "w1": 6.78,
-      "hi52": -0.69,
-      "ytd": 75.57,
+      "price": 234.54,
+      "d1": 1.17,
+      "w1": 6.77,
+      "hi52": -0.7,
+      "ytd": 75.55,
       "spark": [
         2.97,
         1.98,
         -1.89,
         2.44,
-        1.18
+        1.17
       ],
-      "updatedAt": 1798135383543,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -566,7 +566,7 @@
         0.15,
         0.35
       ],
-      "updatedAt": 1798135383536,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -586,7 +586,7 @@
         0.26,
         0.95
       ],
-      "updatedAt": 1798135383535,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -594,19 +594,19 @@
     },
     {
       "sym": "IBM",
-      "price": 284.59,
-      "d1": 1.61,
-      "w1": 5.08,
-      "hi52": -13.19,
-      "ytd": 0.31,
+      "price": 284.53,
+      "d1": 1.59,
+      "w1": 5.06,
+      "hi52": -13.21,
+      "ytd": 0.29,
       "spark": [
         2.13,
         1.76,
         -0.24,
         -0.24,
-        1.61
+        1.59
       ],
-      "updatedAt": 1798135383541,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -626,7 +626,7 @@
         -0.25,
         0.91
       ],
-      "updatedAt": 1798135383538,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -646,7 +646,7 @@
         0.71,
         1.04
       ],
-      "updatedAt": 1798135383545,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -654,19 +654,19 @@
     },
     {
       "sym": "KO",
-      "price": 94.16,
-      "d1": 0.61,
-      "w1": 1.48,
-      "hi52": -5.84,
-      "ytd": 39.64,
+      "price": 94.07,
+      "d1": 0.51,
+      "w1": 1.38,
+      "hi52": -5.93,
+      "ytd": 39.51,
       "spark": [
         0.64,
         -0.64,
         0.54,
         0.33,
-        0.61
+        0.51
       ],
-      "updatedAt": 1798135383546,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -686,7 +686,7 @@
         1.99,
         -1.6
       ],
-      "updatedAt": 1798135383540,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -708,7 +708,7 @@
         1.42,
         1.0
       ],
-      "updatedAt": 1798135385180,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -716,19 +716,19 @@
     },
     {
       "sym": "ESTC",
-      "price": 78.08,
-      "d1": 0.87,
-      "w1": 1.92,
-      "hi52": -27.7,
-      "ytd": 7.61,
+      "price": 78.16,
+      "d1": 0.97,
+      "w1": 2.02,
+      "hi52": -27.63,
+      "ytd": 7.72,
       "spark": [
         3.69,
         1.59,
         -2.33,
         -1.79,
-        0.87
+        0.97
       ],
-      "updatedAt": 1798135385183,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -748,7 +748,7 @@
         0.07,
         -0.39
       ],
-      "updatedAt": 1798135385185,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -940,19 +940,19 @@
     },
     {
       "sym": "ALB",
-      "price": 82.805,
-      "d1": 0.32,
-      "w1": 1.29,
-      "hi52": -62.12,
-      "ytd": -41.69,
+      "price": 82.71,
+      "d1": 0.21,
+      "w1": 1.17,
+      "hi52": -62.16,
+      "ytd": -41.76,
       "spark": [
         -0.57,
         3.64,
         -1.58,
         -0.45,
-        0.32
+        0.21
       ],
-      "updatedAt": 1798135392374,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -972,7 +972,7 @@
         -1.08,
         -0.62
       ],
-      "updatedAt": 1798135392372,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -980,19 +980,19 @@
     },
     {
       "sym": "DD",
-      "price": 151.79,
-      "d1": 0.45,
-      "w1": -0.21,
-      "hi52": -6.65,
-      "ytd": 25.82,
+      "price": 151.87,
+      "d1": 0.5,
+      "w1": -0.16,
+      "hi52": -6.6,
+      "ytd": 25.88,
       "spark": [
         1.35,
         -2.31,
         -0.15,
         0.49,
-        0.45
+        0.5
       ],
-      "updatedAt": 1798135392378,
+      "updatedAt": 1798070400000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1000,19 +1000,19 @@
     },
     {
       "sym": "CCJ",
-      "price": 67.66,
-      "d1": -0.06,
-      "w1": -0.24,
-      "hi52": -49.84,
-      "ytd": -31.17,
+      "price": 67.65,
+      "d1": -0.07,
+      "w1": -0.25,
+      "hi52": -49.85,
+      "ytd": -31.18,
       "spark": [
         -0.03,
         -0.62,
         -1.02,
         1.51,
-        -0.06
+        -0.07
       ],
-      "updatedAt": 1798135392376,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1062,23 +1062,43 @@
     },
     {
       "sym": "RR.L",
-      "price": 1500.0,
-      "d1": 0.37,
-      "w1": 5.96,
-      "hi52": -5.42,
-      "ytd": 25.32,
+      "price": 1494.4,
+      "d1": 1.16,
+      "w1": 7.67,
+      "hi52": -5.78,
+      "ytd": 24.86,
       "spark": [
+        1.99,
         0.72,
         3.58,
         0.03,
-        1.16,
-        0.37
+        1.16
       ],
-      "updatedAt": 1798135407968,
+      "updatedAt": 1797984000000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH"
+    },
+    {
+      "sym": "ADYEN.AS",
+      "price": 844.6,
+      "d1": -1.0,
+      "w1": 6.4,
+      "hi52": -43.12,
+      "ytd": -39.55,
+      "spark": [
+        1.35,
+        1.57,
+        2.75,
+        1.61,
+        -1.0
+      ],
+      "updatedAt": 1797984000000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": false,
+      "name": "ADYEN"
     },
     {
       "sym": "XDWT.DE",
@@ -1099,46 +1119,6 @@
       "ema_5_15": true,
       "ema_uptrend": false,
       "name": "Xtr.(IE)-MSCI Wo.Inform.Techn.R"
-    },
-    {
-      "sym": "IMB.L",
-      "price": 3835.0,
-      "d1": 4.87,
-      "w1": 5.94,
-      "hi52": -1.03,
-      "ytd": 22.79,
-      "spark": [
-        -1.13,
-        -4.67,
-        0.47,
-        6.68,
-        4.87
-      ],
-      "updatedAt": 1798135407956,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "IMPERIAL BRANDS PLC ORD 10P"
-    },
-    {
-      "sym": "ADYEN.AS",
-      "price": 846.4,
-      "d1": 0.21,
-      "w1": 5.21,
-      "hi52": -43.0,
-      "ytd": -39.42,
-      "spark": [
-        1.57,
-        2.75,
-        1.61,
-        -1.0,
-        0.21
-      ],
-      "updatedAt": 1798135401468,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": false,
-      "name": "ADYEN"
     },
     {
       "sym": "HDD.DE",
@@ -1162,19 +1142,19 @@
     },
     {
       "sym": "HXL",
-      "price": 82.03,
-      "d1": 0.39,
-      "w1": 4.8,
-      "hi52": -26.29,
-      "ytd": 7.57,
+      "price": 81.95,
+      "d1": 0.29,
+      "w1": 4.7,
+      "hi52": -26.36,
+      "ytd": 7.46,
       "spark": [
         -0.37,
         4.15,
         -1.21,
         1.83,
-        0.39
+        0.29
       ],
-      "updatedAt": 1798135407954,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1222,19 +1202,19 @@
     },
     {
       "sym": "BRK-B",
-      "price": 588.5,
-      "d1": 0.53,
-      "w1": 3.86,
-      "hi52": -1.41,
-      "ytd": 18.45,
+      "price": 587.84,
+      "d1": 0.41,
+      "w1": 3.75,
+      "hi52": -1.52,
+      "ytd": 18.31,
       "spark": [
         1.69,
         0.27,
         1.11,
         0.21,
-        0.53
+        0.41
       ],
-      "updatedAt": 1798135401472,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1274,7 +1254,7 @@
         0.43,
         0.7
       ],
-      "updatedAt": 1798135407959,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1299,6 +1279,26 @@
       "ema_5_15": true,
       "ema_uptrend": false,
       "name": "iShsII-Gl.Clean Ener.Tra.U.ETFR"
+    },
+    {
+      "sym": "ASML.AS",
+      "price": 1262.2,
+      "d1": 0.65,
+      "w1": 2.95,
+      "hi52": -27.32,
+      "ytd": 28.76,
+      "spark": [
+        5.95,
+        1.82,
+        -2.06,
+        -3.2,
+        0.65
+      ],
+      "updatedAt": 1797984000000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "ASML HOLDING"
     },
     {
       "sym": "QDVW.DE",
@@ -1354,7 +1354,7 @@
         0.0,
         0.0
       ],
-      "updatedAt": 1798135401476,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1379,6 +1379,26 @@
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "iShsIV-MSCI France UCITS ETF  R"
+    },
+    {
+      "sym": "IMB.L",
+      "price": 3657.0,
+      "d1": 6.68,
+      "w1": 1.53,
+      "hi52": -2.64,
+      "ytd": 17.09,
+      "spark": [
+        0.5,
+        -1.13,
+        -4.67,
+        0.47,
+        6.68
+      ],
+      "updatedAt": 1797984000000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "IMPERIAL BRANDS PLC ORD 10P"
     },
     {
       "sym": "ZPRV.DE",
@@ -1421,26 +1441,6 @@
       "name": "iShsIII -S&P Sm.Cap 600 U.ETF R"
     },
     {
-      "sym": "PUIG.MC",
-      "price": 21.86,
-      "d1": 0.92,
-      "w1": 0.92,
-      "hi52": -5.2,
-      "ytd": 51.15,
-      "spark": [
-        1.11,
-        -2.37,
-        -0.19,
-        1.5,
-        0.92
-      ],
-      "updatedAt": 1798135407965,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": true,
-      "name": "PUIG BRANDS, S.A. CLASE B"
-    },
-    {
       "sym": "EXI5.DE",
       "price": 14.098,
       "d1": 1.0,
@@ -1481,26 +1481,6 @@
       "name": "Friedrich Vorwerk Group SE    I"
     },
     {
-      "sym": "0291.HK",
-      "price": 23.38,
-      "d1": 0.17,
-      "w1": 0.0,
-      "hi52": -11.62,
-      "ytd": -7.44,
-      "spark": [
-        0.51,
-        1.19,
-        -3.45,
-        1.66,
-        0.17
-      ],
-      "updatedAt": 1797984000000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "CHINA RES BEER"
-    },
-    {
       "sym": "DOU.DE",
       "price": 6.82,
       "d1": 0.44,
@@ -1521,20 +1501,40 @@
       "name": "Douglas AG                    N"
     },
     {
-      "sym": "EL.PA",
-      "price": 158.75,
-      "d1": 0.03,
-      "w1": -0.38,
-      "hi52": -43.2,
-      "ytd": -38.79,
+      "sym": "0291.HK",
+      "price": 23.32,
+      "d1": -0.26,
+      "w1": -0.77,
+      "hi52": -11.85,
+      "ytd": -7.67,
       "spark": [
+        1.19,
+        -3.45,
+        1.66,
+        0.17,
+        -0.26
+      ],
+      "updatedAt": 1798070400000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "CHINA RES BEER"
+    },
+    {
+      "sym": "EL.PA",
+      "price": 158.7,
+      "d1": 0.63,
+      "w1": -1.06,
+      "hi52": -43.22,
+      "ytd": -38.81,
+      "spark": [
+        -0.65,
         -1.22,
         -0.73,
         0.93,
-        0.63,
-        0.03
+        0.63
       ],
-      "updatedAt": 1798135401485,
+      "updatedAt": 1797984000000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -1561,6 +1561,26 @@
       "name": "Gerresheimer AG               I"
     },
     {
+      "sym": "PUIG.MC",
+      "price": 21.66,
+      "d1": 1.5,
+      "w1": -1.1,
+      "hi52": -6.07,
+      "ytd": 49.77,
+      "spark": [
+        -1.1,
+        1.11,
+        -2.37,
+        -0.19,
+        1.5
+      ],
+      "updatedAt": 1797984000000,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": true,
+      "name": "PUIG BRANDS, S.A. CLASE B"
+    },
+    {
       "sym": "QBTS",
       "price": 9.18,
       "d1": 2.4,
@@ -1574,7 +1594,7 @@
         -4.42,
         2.4
       ],
-      "updatedAt": 1798135401479,
+      "updatedAt": 1798070400000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1601,26 +1621,6 @@
       "name": "Fielmann Group AG             I"
     },
     {
-      "sym": "ASML.AS",
-      "price": 1271.8,
-      "d1": 0.76,
-      "w1": -2.09,
-      "hi52": -26.76,
-      "ytd": 29.73,
-      "spark": [
-        1.82,
-        -2.06,
-        -3.2,
-        0.65,
-        0.76
-      ],
-      "updatedAt": 1798135401470,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "ASML HOLDING"
-    },
-    {
       "sym": "PTP.DE",
       "price": 1.725,
       "d1": -3.09,
@@ -1644,19 +1644,19 @@
   "crypto": [
     {
       "sym": "BTC-EUR",
-      "price": 46132.3281,
-      "d1": 4.76,
-      "w1": 4.61,
-      "hi52": -45.12,
-      "ytd": -38.91,
+      "price": 45961.4219,
+      "d1": 4.37,
+      "w1": 4.22,
+      "hi52": -45.32,
+      "ytd": -39.13,
       "spark": [
         -1.47,
         -3.28,
         6.68,
         -1.78,
-        4.76
+        4.37
       ],
-      "updatedAt": 1798135409585,
+      "updatedAt": 1798157154759,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -1664,19 +1664,19 @@
     },
     {
       "sym": "ETH-EUR",
-      "price": 1464.59,
-      "d1": 2.56,
-      "w1": -0.06,
-      "hi52": -49.76,
-      "ytd": -42.64,
+      "price": 1456.79,
+      "d1": 2.02,
+      "w1": -0.59,
+      "hi52": -50.03,
+      "ytd": -42.94,
       "spark": [
         -1.59,
         -3.75,
         4.01,
         -1.08,
-        2.56
+        2.02
       ],
-      "updatedAt": 1798135409587,
+      "updatedAt": 1798157154760,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -1684,19 +1684,19 @@
     },
     {
       "sym": "SOL-EUR",
-      "price": 56.91,
-      "d1": 2.7,
-      "w1": 0.72,
-      "hi52": -55.24,
-      "ytd": -47.24,
+      "price": 57.13,
+      "d1": 3.09,
+      "w1": 1.11,
+      "hi52": -55.07,
+      "ytd": -47.04,
       "spark": [
         -1.5,
         -2.63,
         4.15,
         -1.82,
-        2.7
+        3.09
       ],
-      "updatedAt": 1798135409589,
+      "updatedAt": 1798157154762,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -1704,19 +1704,19 @@
     },
     {
       "sym": "XRP-EUR",
-      "price": 0.7615,
-      "d1": 4.93,
-      "w1": 2.37,
-      "hi52": -62.96,
-      "ytd": -52.35,
+      "price": 0.7584,
+      "d1": 4.5,
+      "w1": 1.95,
+      "hi52": -63.11,
+      "ytd": -52.54,
       "spark": [
         -2.13,
         -3.28,
         3.42,
         -0.35,
-        4.93
+        4.5
       ],
-      "updatedAt": 1798135409591,
+      "updatedAt": 1798157154763,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -2091,7 +2091,7 @@
   },
   "breadth": {
     "fear_greed": {
-      "score": 54.1,
+      "score": 54.3,
       "rating": "Neutral"
     },
     "naaim": null,
@@ -2100,12 +2100,12 @@
       "decliners": 60
     },
     "new_high_low": {
-      "new_highs": 41,
+      "new_highs": 42,
       "new_lows": 1
     },
     "pct_above_sma20": 63.8,
     "pct_above_sma50": 54.9,
-    "pct_above_sma200": 60.2
+    "pct_above_sma200": 60.0
   },
   "etfmain": [
     {
