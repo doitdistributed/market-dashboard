@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:02:59Z",
+  "generated_at": "2026-12-26T00:05:01Z",
   "futures": [],
   "dxvix": [
     {
@@ -1644,19 +1644,19 @@
   "crypto": [
     {
       "sym": "BTC-EUR",
-      "price": 46207.2305,
-      "d1": 0.61,
-      "w1": 6.34,
-      "hi52": -45.03,
-      "ytd": -38.81,
+      "price": 46561.8906,
+      "d1": 1.38,
+      "w1": 7.16,
+      "hi52": -44.61,
+      "ytd": -38.34,
       "spark": [
         -3.28,
         6.68,
         -1.78,
         4.29,
-        0.61
+        1.38
       ],
-      "updatedAt": 1798221803410,
+      "updatedAt": 1798243527858,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -1664,19 +1664,19 @@
     },
     {
       "sym": "ETH-EUR",
-      "price": 1469.64,
-      "d1": 0.9,
-      "w1": 1.91,
-      "hi52": -49.58,
-      "ytd": -42.44,
+      "price": 1482.48,
+      "d1": 1.78,
+      "w1": 2.8,
+      "hi52": -49.14,
+      "ytd": -41.94,
       "spark": [
         -3.75,
         4.01,
         -1.08,
         2.0,
-        0.9
+        1.78
       ],
-      "updatedAt": 1798221803412,
+      "updatedAt": 1798243527860,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1684,19 +1684,19 @@
     },
     {
       "sym": "SOL-EUR",
-      "price": 56.93,
-      "d1": -0.46,
-      "w1": 2.29,
-      "hi52": -55.23,
-      "ytd": -47.22,
+      "price": 57.23,
+      "d1": 0.06,
+      "w1": 2.83,
+      "hi52": -54.99,
+      "ytd": -46.95,
       "spark": [
         -2.63,
         4.15,
         -1.82,
         3.21,
-        -0.46
+        0.06
       ],
-      "updatedAt": 1798221803413,
+      "updatedAt": 1798243527862,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -1704,19 +1704,19 @@
     },
     {
       "sym": "XRP-EUR",
-      "price": 0.758,
-      "d1": -0.05,
-      "w1": 4.11,
-      "hi52": -63.13,
-      "ytd": -52.57,
+      "price": 0.7644,
+      "d1": 0.8,
+      "w1": 4.99,
+      "hi52": -62.82,
+      "ytd": -52.17,
       "spark": [
         -3.28,
         3.42,
         -0.35,
         4.49,
-        -0.05
+        0.8
       ],
-      "updatedAt": 1798221803414,
+      "updatedAt": 1798243527864,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": false,
@@ -2096,16 +2096,16 @@
     },
     "naaim": null,
     "advance_decline": {
-      "advancers": 444,
+      "advancers": 443,
       "decliners": 59
     },
     "new_high_low": {
       "new_highs": 42,
       "new_lows": 1
     },
-    "pct_above_sma20": 63.8,
-    "pct_above_sma50": 54.9,
-    "pct_above_sma200": 60.0
+    "pct_above_sma20": 63.7,
+    "pct_above_sma50": 54.8,
+    "pct_above_sma200": 59.9
   },
   "etfmain": [
     {
