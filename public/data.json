@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-01T00:06:24Z",
+  "generated_at": "2027-01-01T14:09:51Z",
   "futures": [],
   "dxvix": [
     {
       "sym": "DX-Y.NYB",
-      "price": 107.447,
-      "d1": 0.42,
+      "price": 107.44,
+      "d1": 0.41,
       "w1": 1.01,
-      "hi52": -0.05,
+      "hi52": -0.07,
       "ytd": 0.0,
       "spark": [
         -0.29,
         0.32,
         0.39,
         0.18,
-        0.42
+        0.41
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": true,
@@ -46,17 +46,17 @@
   "metals": [
     {
       "sym": "GC=F",
-      "price": 3588.8999,
-      "d1": 1.56,
-      "w1": -0.82,
-      "hi52": -35.75,
+      "price": 3596.7,
+      "d1": 1.79,
+      "w1": -0.61,
+      "hi52": -35.61,
       "ytd": 0.0,
       "spark": [
         0.78,
         -1.2,
         -1.08,
         -0.86,
-        1.56
+        1.79
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": false,
@@ -66,17 +66,17 @@
     },
     {
       "sym": "SI=F",
-      "price": 42.54,
-      "d1": 5.63,
-      "w1": 2.6,
-      "hi52": -64.93,
+      "price": 42.442,
+      "d1": 5.38,
+      "w1": 2.37,
+      "hi52": -65.01,
       "ytd": 0.0,
       "spark": [
         2.32,
         -2.05,
         -1.01,
         -2.09,
-        5.63
+        5.38
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": false,
@@ -86,37 +86,37 @@
     },
     {
       "sym": "HG=F",
-      "price": 6.026,
-      "d1": 10.92,
-      "w1": 11.37,
-      "hi52": -11.77,
+      "price": 5.9815,
+      "d1": 10.11,
+      "w1": 10.54,
+      "hi52": -12.42,
       "ytd": 0.0,
       "spark": [
         0.81,
         -1.1,
         -0.32,
         1.01,
-        10.92
+        10.11
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": true,
       "ema_5_15": true,
-      "ema_uptrend": true,
+      "ema_uptrend": false,
       "name": "Copper Sep 26"
     },
     {
       "sym": "PL=F",
-      "price": 1450.9,
-      "d1": 5.2,
-      "w1": 7.96,
-      "hi52": -49.13,
+      "price": 1465.4,
+      "d1": 6.25,
+      "w1": 9.04,
+      "hi52": -48.63,
       "ytd": 0.0,
       "spark": [
         2.6,
         -0.83,
         1.78,
         -0.91,
-        5.2
+        6.25
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": true,
@@ -126,17 +126,17 @@
     },
     {
       "sym": "PA=F",
-      "price": 951.5,
-      "d1": 7.48,
-      "w1": 4.84,
-      "hi52": -56.15,
+      "price": 945.4,
+      "d1": 6.79,
+      "w1": 4.16,
+      "hi52": -56.43,
       "ytd": 0.0,
       "spark": [
         1.43,
         -1.1,
         0.27,
         -3.03,
-        7.48
+        6.79
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": true,
@@ -148,17 +148,17 @@
   "commod": [
     {
       "sym": "CL=F",
-      "price": 80.64,
-      "d1": 5.61,
-      "w1": -0.8,
-      "hi52": -32.51,
+      "price": 80.87,
+      "d1": 5.91,
+      "w1": -0.52,
+      "hi52": -32.32,
       "ytd": 0.0,
       "spark": [
         -0.44,
         -1.29,
         -1.2,
         -3.26,
-        5.61
+        5.91
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": false,
@@ -168,17 +168,17 @@
     },
     {
       "sym": "NG=F",
-      "price": 2.697,
-      "d1": -1.86,
-      "w1": -23.88,
-      "hi52": -65.54,
+      "price": 2.689,
+      "d1": -2.15,
+      "w1": -24.1,
+      "hi52": -65.64,
       "ytd": 0.0,
       "spark": [
         -2.79,
         -13.27,
         3.11,
         -10.78,
-        -1.86
+        -2.15
       ],
       "updatedAt": 1798675200000,
       "ema_5_10": false,
@@ -290,19 +290,19 @@
     },
     {
       "sym": "^NSEI",
-      "price": 25078.6504,
-      "d1": -0.78,
-      "w1": -1.52,
-      "hi52": -4.91,
+      "price": 25275.5,
+      "d1": -0.14,
+      "w1": -0.02,
+      "hi52": -4.16,
       "ytd": 0.0,
       "spark": [
-        0.24,
-        -0.96,
         0.44,
         -0.46,
-        -0.78
+        -0.78,
+        0.92,
+        -0.14
       ],
-      "updatedAt": 1798711874000,
+      "updatedAt": 1798798271000,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -310,17 +310,17 @@
     },
     {
       "sym": "000001.SS",
-      "price": 3583.5691,
-      "d1": 0.59,
-      "w1": 0.14,
-      "hi52": -15.86,
+      "price": 3610.9719,
+      "d1": 0.76,
+      "w1": 0.76,
+      "hi52": -15.21,
       "ytd": 0.0,
       "spark": [
-        0.14,
         -0.73,
         -0.11,
         0.25,
-        0.59
+        0.59,
+        0.76
       ],
       "updatedAt": 1798700424000,
       "ema_5_10": false,
@@ -330,37 +330,37 @@
     },
     {
       "sym": "^HSI",
-      "price": 22723.8105,
-      "d1": 1.01,
-      "w1": 2.22,
-      "hi52": -19.01,
+      "price": 22773.4805,
+      "d1": 0.22,
+      "w1": 0.8,
+      "hi52": -18.83,
       "ytd": 0.0,
       "spark": [
-        1.63,
         0.46,
         -1.38,
         0.5,
-        1.01
+        1.01,
+        0.22
       ],
       "updatedAt": 1798690132000,
       "ema_5_10": true,
       "ema_5_15": true,
-      "ema_uptrend": false,
+      "ema_uptrend": true,
       "name": "HANG SENG INDEX"
     },
     {
       "sym": "^FTSE",
-      "price": 10948.5996,
-      "d1": 0.03,
-      "w1": 1.81,
-      "hi52": -0.7,
+      "price": 10960.2998,
+      "d1": 0.11,
+      "w1": 1.46,
+      "hi52": -0.59,
       "ytd": 0.0,
       "spark": [
-        0.45,
         0.97,
         0.28,
         0.07,
-        0.03
+        0.03,
+        0.11
       ],
       "updatedAt": 1798734481000,
       "ema_5_10": true,
@@ -370,17 +370,17 @@
     },
     {
       "sym": "^FCHI",
-      "price": 8405.0098,
-      "d1": 0.11,
-      "w1": 1.67,
-      "hi52": -4.0,
+      "price": 8377.9199,
+      "d1": -0.32,
+      "w1": 0.27,
+      "hi52": -4.31,
       "ytd": 0.0,
       "spark": [
-        1.07,
         0.32,
         0.23,
         -0.06,
-        0.11
+        0.11,
+        -0.32
       ],
       "updatedAt": 1798736702000,
       "ema_5_10": true,
@@ -1042,19 +1042,19 @@
   "portfolio_watchlist": [
     {
       "sym": "IMB.L",
-      "price": 3800.0,
-      "d1": 0.4,
-      "w1": 11.37,
-      "hi52": -1.94,
+      "price": 3815.0,
+      "d1": 0.39,
+      "w1": 11.29,
+      "hi52": -1.55,
       "ytd": 0.0,
       "spark": [
-        0.47,
         6.68,
         4.87,
         -1.3,
-        0.4
+        0.4,
+        0.39
       ],
-      "updatedAt": 1798588800000,
+      "updatedAt": 1798675200000,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1099,26 +1099,6 @@
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "CHINA RES BEER"
-    },
-    {
-      "sym": "ASML.AS",
-      "price": 1294.6,
-      "d1": -0.2,
-      "w1": 3.24,
-      "hi52": -25.45,
-      "ytd": 0.0,
-      "spark": [
-        0.65,
-        0.76,
-        2.06,
-        -0.06,
-        -0.2
-      ],
-      "updatedAt": 1798588800000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "ASML HOLDING"
     },
     {
       "sym": "XDRE.DE",
@@ -1261,6 +1241,26 @@
       "name": "iSh.ST.Eu.600 Real Es.U.ETF DEI"
     },
     {
+      "sym": "ASML.AS",
+      "price": 1290.2,
+      "d1": -0.34,
+      "w1": 2.22,
+      "hi52": -25.7,
+      "ytd": 0.0,
+      "spark": [
+        0.76,
+        2.06,
+        -0.06,
+        -0.2,
+        -0.34
+      ],
+      "updatedAt": 1798675200000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "ASML HOLDING"
+    },
+    {
       "sym": "IS3U.DE",
       "price": 66.41,
       "d1": -0.08,
@@ -1341,26 +1341,6 @@
       "name": "iShsII-Gl.Clean Ener.Tra.U.ETFR"
     },
     {
-      "sym": "RR.L",
-      "price": 1496.6,
-      "d1": -0.37,
-      "w1": 1.34,
-      "hi52": -5.64,
-      "ytd": 0.0,
-      "spark": [
-        0.03,
-        1.16,
-        0.37,
-        0.15,
-        -0.37
-      ],
-      "updatedAt": 1798588800000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH"
-    },
-    {
       "sym": "IUS3.DE",
       "price": 102.86,
       "d1": 0.78,
@@ -1399,26 +1379,6 @@
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "Xtr.(IE)-MSCI Wo.Inform.Techn.R"
-    },
-    {
-      "sym": "PUIG.MC",
-      "price": 21.54,
-      "d1": -0.55,
-      "w1": 0.94,
-      "hi52": -6.59,
-      "ytd": 0.0,
-      "spark": [
-        1.5,
-        0.92,
-        0.09,
-        -1.01,
-        -0.55
-      ],
-      "updatedAt": 1798588800000,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": true,
-      "name": "PUIG BRANDS, S.A. CLASE B"
     },
     {
       "sym": "HABA.DE",
@@ -1461,6 +1421,26 @@
       "name": "Pentixapharm Holding AG       N"
     },
     {
+      "sym": "ADYEN.AS",
+      "price": 848.6,
+      "d1": 0.31,
+      "w1": 0.47,
+      "hi52": -42.86,
+      "ytd": 0.0,
+      "spark": [
+        0.21,
+        0.35,
+        0.86,
+        -1.25,
+        0.31
+      ],
+      "updatedAt": 1798675200000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "ADYEN"
+    },
+    {
       "sym": "BRK-B",
       "price": 587.01,
       "d1": -0.74,
@@ -1481,24 +1461,24 @@
       "name": "Berkshire Hathaway Inc. New"
     },
     {
-      "sym": "EL.PA",
-      "price": 157.65,
-      "d1": 0.61,
-      "w1": -0.03,
-      "hi52": -43.59,
+      "sym": "RR.L",
+      "price": 1478.0,
+      "d1": -1.24,
+      "w1": 0.05,
+      "hi52": -6.81,
       "ytd": 0.0,
       "spark": [
-        0.63,
-        0.03,
-        -0.06,
-        -1.23,
-        0.61
+        1.16,
+        0.37,
+        0.15,
+        -0.37,
+        -1.24
       ],
-      "updatedAt": 1798588800000,
-      "ema_5_10": false,
-      "ema_5_15": false,
-      "ema_uptrend": false,
-      "name": "ESSILORLUXOTTICA"
+      "updatedAt": 1798675200000,
+      "ema_5_10": true,
+      "ema_5_15": true,
+      "ema_uptrend": true,
+      "name": "ROLLS-ROYCE HOLDINGS PLC ORD SH"
     },
     {
       "sym": "DOU.DE",
@@ -1539,26 +1519,6 @@
       "ema_5_15": true,
       "ema_uptrend": true,
       "name": "thyssenkrupp nucera AG&Co.KGaAI"
-    },
-    {
-      "sym": "ADYEN.AS",
-      "price": 846.0,
-      "d1": -1.25,
-      "w1": -0.83,
-      "hi52": -43.03,
-      "ytd": 0.0,
-      "spark": [
-        -1.0,
-        0.21,
-        0.35,
-        0.86,
-        -1.25
-      ],
-      "updatedAt": 1798588800000,
-      "ema_5_10": true,
-      "ema_5_15": true,
-      "ema_uptrend": true,
-      "name": "ADYEN"
     },
     {
       "sym": "BRN.AX",
@@ -1621,6 +1581,46 @@
       "name": "Linde plc"
     },
     {
+      "sym": "EL.PA",
+      "price": 156.85,
+      "d1": -0.51,
+      "w1": -1.17,
+      "hi52": -43.88,
+      "ytd": 0.0,
+      "spark": [
+        0.03,
+        -0.06,
+        -1.23,
+        0.61,
+        -0.51
+      ],
+      "updatedAt": 1798675200000,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": false,
+      "name": "ESSILORLUXOTTICA"
+    },
+    {
+      "sym": "PUIG.MC",
+      "price": 21.3,
+      "d1": -1.11,
+      "w1": -1.66,
+      "hi52": -7.63,
+      "ytd": 0.0,
+      "spark": [
+        0.92,
+        0.09,
+        -1.01,
+        -0.55,
+        -1.11
+      ],
+      "updatedAt": 1798675200000,
+      "ema_5_10": false,
+      "ema_5_15": false,
+      "ema_uptrend": true,
+      "name": "PUIG BRANDS, S.A. CLASE B"
+    },
+    {
       "sym": "QBTS",
       "price": 8.45,
       "d1": -4.09,
@@ -1644,19 +1644,19 @@
   "crypto": [
     {
       "sym": "BTC-EUR",
-      "price": 46891.8984,
-      "d1": -0.49,
-      "w1": 1.82,
-      "hi52": -44.21,
+      "price": 46903.6016,
+      "d1": 0.28,
+      "w1": 1.91,
+      "hi52": -44.2,
       "ytd": 0.0,
       "spark": [
-        -0.07,
         -0.32,
         -1.49,
         4.26,
-        -0.49
+        -0.74,
+        0.28
       ],
-      "updatedAt": 1798762011351,
+      "updatedAt": 1798812617637,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1664,19 +1664,19 @@
     },
     {
       "sym": "ETH-EUR",
-      "price": 1519.1899,
-      "d1": 0.96,
-      "w1": 3.05,
-      "hi52": -47.88,
+      "price": 1538.37,
+      "d1": 1.54,
+      "w1": 4.32,
+      "hi52": -47.23,
       "ytd": 0.0,
       "spark": [
-        0.02,
         -0.06,
         -1.92,
         4.09,
-        0.96
+        0.69,
+        1.54
       ],
-      "updatedAt": 1798762011352,
+      "updatedAt": 1798812617639,
       "ema_5_10": true,
       "ema_5_15": true,
       "ema_uptrend": true,
@@ -1684,39 +1684,39 @@
     },
     {
       "sym": "SOL-EUR",
-      "price": 56.76,
-      "d1": -0.36,
-      "w1": 1.38,
-      "hi52": -55.36,
+      "price": 57.9,
+      "d1": 2.17,
+      "w1": 3.67,
+      "hi52": -54.46,
       "ytd": 0.0,
       "spark": [
-        -0.25,
         0.69,
         -0.8,
         2.13,
-        -0.36
+        -0.51,
+        2.17
       ],
-      "updatedAt": 1798762011353,
+      "updatedAt": 1798812617641,
       "ema_5_10": true,
       "ema_5_15": true,
-      "ema_uptrend": false,
+      "ema_uptrend": true,
       "name": "Solana EUR"
     },
     {
       "sym": "XRP-EUR",
-      "price": 0.7023,
-      "d1": -1.68,
-      "w1": -6.48,
-      "hi52": -65.84,
+      "price": 0.7124,
+      "d1": 1.64,
+      "w1": -3.44,
+      "hi52": -65.35,
       "ytd": 0.0,
       "spark": [
-        -1.76,
         -1.92,
         -2.53,
         1.28,
-        -1.68
+        -1.87,
+        1.64
       ],
-      "updatedAt": 1798762011354,
+      "updatedAt": 1798812617642,
       "ema_5_10": false,
       "ema_5_15": false,
       "ema_uptrend": false,
@@ -2091,19 +2091,19 @@
   },
   "breadth": {
     "fear_greed": {
-      "score": 40.8,
+      "score": 40.7,
       "rating": "Fear"
     },
     "naaim": null,
     "advance_decline": {
-      "advancers": 58,
-      "decliners": 443
+      "advancers": 59,
+      "decliners": 442
     },
     "new_high_low": {
       "new_highs": 8,
       "new_lows": 12
     },
-    "pct_above_sma20": 39.4,
+    "pct_above_sma20": 39.6,
     "pct_above_sma50": 37.6,
     "pct_above_sma200": 52.6
   },
